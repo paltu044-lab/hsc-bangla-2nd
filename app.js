@@ -32,6 +32,7 @@ function question(q,i,total,chosen,pick,reveal){
  q.opts.forEach((o,k)=>{const cls=reveal?(o===q.answer?'ok':o===chosen?'no':''):(o===chosen?'sel':'');
   const b=btn(`${'কখগঘ'[k]}) ${o}`,()=>pick(o),cls);b.disabled=reveal});
  if(reveal)el('div',`${chosen===q.answer?'✅ সঠিক!':chosen?'❌ ভুল।':'উত্তর দেওয়া হয়নি।'} সঠিক উত্তর: ${q.answer}। ${q.explanation}`,'box');
+ if(reveal)btn('🔍 ওয়েবে সার্চ করুন',()=>{if(!navigator.onLine)return alert('সার্চ করতে ইন্টারনেট চালু করুন।');open('https://www.google.com/search?q='+encodeURIComponent(q.q+' '+q.answer+' বাংলা ব্যাকরণ'),'_blank','noopener')});
  btn(S.marks[q.id]?'★ বুকমার্ক সরান':'☆ বুকমার্ক করুন',e=>{S.marks[q.id]=!S.marks[q.id];save();e.target.textContent=S.marks[q.id]?'★ বুকমার্ক সরান':'☆ বুকমার্ক করুন'});
 }
 function practice(list,title){
