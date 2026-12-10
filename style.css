@@ -1,0 +1,10 @@
+:root{--g:#0b5d4b;--bg:#f2f7f5;--c:#fff;--t:#14231f;--l:#c5d8d1}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a17;--c:#192823;--t:#e8f2ee;--l:#35514a;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:18px/1.6 "Noto Sans Bengali","Hind Siliguri","Nirmala UI",sans-serif}
+header{background:var(--g);color:#fff;display:flex;gap:12px;align-items:center;padding:10px 16px;position:sticky;top:0}
+main{max-width:720px;margin:auto;padding:16px}
+button{font:inherit;display:block;width:100%;text-align:left;padding:13px 16px;margin:8px 0;border:2px solid var(--l);border-radius:12px;background:var(--c);color:var(--t);cursor:pointer}
+header button{width:auto;margin:0;padding:6px 12px}button:disabled{cursor:default;opacity:.75}
+.main{background:var(--g);color:#fff;text-align:center}.ok{border-color:#1a9c5b;background:#1a9c5b33;opacity:1!important}.no{border-color:#d64545;background:#d6454533;opacity:1!important}.sel{border-color:var(--g);background:#0b5d4b33}
+.row{display:flex;gap:8px}.row button{text-align:center}.box{border-left:5px solid var(--g);background:var(--c);padding:10px 14px;margin:10px 0}
+progress{width:100%;accent-color:var(--g)}small{display:block}
